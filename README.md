@@ -9,7 +9,7 @@ Made with AI tools.
 
 | | 26.4.1 (`main`) | 1.21.8 ([`1.21.8`](https://github.com/kwangsoo-assemble/MCplugin_FiguraFSB_quadaFork/tree/1.21.8) branch) |
 |---|---|---|
-| Version | `0.1.6.2+26.4.1` | `0.1.6.2` |
+| Version | `0.1.6.3+26.4.1` | `0.1.6.2` |
 | Server | Paper / Purpur 26.4.1 | Paper / Purpur 1.21.8 |
 | Java | 25 | 21 |
 | Companion client | [MCmod_Figura_quadaFork](https://github.com/kwangsoo-assemble/MCmod_Figura_quadaFork) `main` | [MCmod_Figura_quadaFork](https://github.com/kwangsoo-assemble/MCmod_Figura_quadaFork) `1.21.8` branch |
